@@ -1,0 +1,48 @@
+Streaming transaction logs mentioning 6dgSbRT48mrZLtUvNVLZQxyz8TsYWBqUxYRkRWiv6H9G. Confirmed commitment
+Transaction executed in slot 5:
+  Signature: 4WcGKJdELdcPuQWQcKJQKdUsTGcJGW6WHP82by7tD1ri4N1uf1wvP8dZmGwanSLo7z5WAgeCYGP2cNUfZrytf5EZ
+  Status: Ok
+  Log Messages:
+    Program 6dgSbRT48mrZLtUvNVLZQxyz8TsYWBqUxYRkRWiv6H9G invoke [1]
+    Program log: Instruction: InitializeCounter
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program log: Counter initialized to 0
+    Program 6dgSbRT48mrZLtUvNVLZQxyz8TsYWBqUxYRkRWiv6H9G consumed 7217 of 200000 compute units
+    Program 6dgSbRT48mrZLtUvNVLZQxyz8TsYWBqUxYRkRWiv6H9G success
+Transaction executed in slot 6:
+  Signature: 55JXhiELz5PT9ynin1uYyRpZXQ6n3dGzaMbTvNN727jN7zLc8PqXTBtp72YvG8Fv6gr8HQBbcu4Wotntbnc8hLeb
+  Status: Ok
+  Log Messages:
+    Program 6dgSbRT48mrZLtUvNVLZQxyz8TsYWBqUxYRkRWiv6H9G invoke [1]
+    Program log: Instruction: IncrementCounter
+    Program log: Counter incremented to 1
+    Program 6dgSbRT48mrZLtUvNVLZQxyz8TsYWBqUxYRkRWiv6H9G consumed 3238 of 200000 compute units
+    Program 6dgSbRT48mrZLtUvNVLZQxyz8TsYWBqUxYRkRWiv6H9G success
+Transaction executed in slot 7:
+  Signature: 2sUwtfAzUZGDErAhKSuF1dyv9cX9JDbk5kTfyhw3a6oGpZNnxykdpL6u6nhe29gn8v5WptZcAu3QoJDRr3c2uU1m
+  Status: Ok
+  Log Messages:
+    Program 6dgSbRT48mrZLtUvNVLZQxyz8TsYWBqUxYRkRWiv6H9G invoke [1]
+    Program log: Instruction: DecrementCounter
+    Program log: Counter decremented to 0
+    Program 6dgSbRT48mrZLtUvNVLZQxyz8TsYWBqUxYRkRWiv6H9G consumed 3244 of 200000 compute units
+    Program 6dgSbRT48mrZLtUvNVLZQxyz8TsYWBqUxYRkRWiv6H9G success
+Transaction executed in slot 8:
+  Signature: 3pXcwNQroAz2yeo8qAJwjUdRj4DJDQBu7Yiypwc7dAVjARwRbAPbk4feaHPCDfSYgT9sS8faBPEkfzYBWCxac3eq
+  Status: Ok
+  Log Messages:
+    Program 6dgSbRT48mrZLtUvNVLZQxyz8TsYWBqUxYRkRWiv6H9G invoke [1]
+    Program log: Instruction: IncrementCounter
+    Program log: Counter incremented to 1
+    Program 6dgSbRT48mrZLtUvNVLZQxyz8TsYWBqUxYRkRWiv6H9G consumed 3238 of 200000 compute units
+    Program 6dgSbRT48mrZLtUvNVLZQxyz8TsYWBqUxYRkRWiv6H9G success
+Transaction executed in slot 9:
+  Signature: 2dV31FbHrbHQm1Hcrw5m267TznFrGoDv188jGr5zYX2awgPpVTsuJxcRq81BKi9JXctiRjGFdSvcH5YqE6YXjJTx
+  Status: Ok
+  Log Messages:
+    Program 6dgSbRT48mrZLtUvNVLZQxyz8TsYWBqUxYRkRWiv6H9G invoke [1]
+    Program log: Instruction: ResetCounter
+    Program log: Counter reset to 0
+    Program 6dgSbRT48mrZLtUvNVLZQxyz8TsYWBqUxYRkRWiv6H9G consumed 3239 of 200000 compute units
+    Program 6dgSbRT48mrZLtUvNVLZQxyz8TsYWBqUxYRkRWiv6H9G success

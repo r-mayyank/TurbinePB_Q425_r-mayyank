@@ -1,0 +1,1 @@
+/Users/mayank/Developer/SolanaDev/Turbin3/task0/solana-counter/counter/target/sbpf-solana-solana/release/counter.so: /Users/mayank/Developer/SolanaDev/Turbin3/task0/solana-counter/counter/programs/counter/src/lib.rs

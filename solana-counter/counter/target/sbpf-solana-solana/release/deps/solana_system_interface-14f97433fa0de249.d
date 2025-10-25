@@ -1,0 +1,9 @@
+/Users/mayank/Developer/SolanaDev/Turbin3/task0/solana-counter/counter/target/sbpf-solana-solana/release/deps/libsolana_system_interface-14f97433fa0de249.rmeta: /Users/mayank/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-system-interface-1.0.0/src/lib.rs /Users/mayank/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-system-interface-1.0.0/src/error.rs /Users/mayank/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-system-interface-1.0.0/src/instruction.rs
+
+/Users/mayank/Developer/SolanaDev/Turbin3/task0/solana-counter/counter/target/sbpf-solana-solana/release/deps/libsolana_system_interface-14f97433fa0de249.rlib: /Users/mayank/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-system-interface-1.0.0/src/lib.rs /Users/mayank/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-system-interface-1.0.0/src/error.rs /Users/mayank/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-system-interface-1.0.0/src/instruction.rs
+
+/Users/mayank/Developer/SolanaDev/Turbin3/task0/solana-counter/counter/target/sbpf-solana-solana/release/deps/solana_system_interface-14f97433fa0de249.d: /Users/mayank/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-system-interface-1.0.0/src/lib.rs /Users/mayank/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-system-interface-1.0.0/src/error.rs /Users/mayank/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-system-interface-1.0.0/src/instruction.rs
+
+/Users/mayank/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-system-interface-1.0.0/src/lib.rs:
+/Users/mayank/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-system-interface-1.0.0/src/error.rs:
+/Users/mayank/.cargo/registry/src/index.crates.io-6f17d22bba15001f/solana-system-interface-1.0.0/src/instruction.rs:

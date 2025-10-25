@@ -1,0 +1,1 @@
+{"rustc":10859167649901777229,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[1852463361802237065,"build_script_build",false,1235760876766673909]],"local":[{"RerunIfChanged":{"output":"debug/build/anyhow-52f6b9fc5d863c0f/output","paths":["src/nightly.rs"]}}],"rustflags":["--cfg","procmacro2_semver_exempt","-A","warnings"],"config":0,"compile_kind":0}
